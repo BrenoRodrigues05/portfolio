@@ -6,7 +6,7 @@ import { FaDatabase, FaJava } from "react-icons/fa6";
 import {
   SiSharp, SiDotnet, SiReact, SiNextdotjs, SiTypescript,
   SiTailwindcss, SiDocker, SiGit, SiSpringboot, SiMysql,
-  SiPostgresql, SiDbeaver, SiPostman, SiNodedotjs
+  SiPostgresql, SiDbeaver, SiPostman, SiGithubactions, SiKotlin, SiVite
 } from "react-icons/si";
 import { Cpu, Layers, Database } from "lucide-react";
 
@@ -18,10 +18,11 @@ const categories = [
     accentSoft: "rgba(0, 240, 255, 0.08)",
     technologies: [
       { name: "C#", icon: SiSharp },
-      { name: ".NET 8", icon: SiDotnet },
-      { name: "EF Core", icon: SiDotnet }, 
+      { name: ".NET", icon: SiDotnet },
+      { name: "EF Core", icon: SiDotnet },
       { name: "Java", icon: FaJava },
       { name: "Spring Boot", icon: SiSpringboot },
+      { name: "Kotlin", icon: SiKotlin },
     ],
   },
   {
@@ -34,7 +35,7 @@ const categories = [
       { name: "Next.js", icon: SiNextdotjs },
       { name: "TypeScript", icon: SiTypescript },
       { name: "Tailwind CSS", icon: SiTailwindcss },
-      { name: "Node.js", icon: SiNodedotjs }, 
+      { name: "Vite", icon: SiVite },
     ],
   },
   {
@@ -48,8 +49,9 @@ const categories = [
       { name: "PostgreSQL", icon: SiPostgresql },
       { name: "Docker", icon: SiDocker },
       { name: "Git", icon: SiGit },
+      { name: "CI/CD", icon: SiGithubactions },
       { name: "DBeaver", icon: SiDbeaver },
-      { name: "Postman", icon: SiPostman }, 
+      { name: "Postman", icon: SiPostman },
     ],
   },
 ];

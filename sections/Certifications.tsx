@@ -7,73 +7,101 @@ import { ExternalLink, ShieldCheck } from "lucide-react";
 const certifications = [
   {
     num: "ACHIEVEMENT_01",
+    title: "Clean Architecture Essencial ASP.NET Core com C#",
+    institution: "Udemy",
+    duration: "14h",
+    date: "06/11/2026",
+    code: "UC-c327488a-d8da-42a2-833e-f27185d5b682",
+    url: "https://ude.my/UC-c327488a-d8da-42a2-833e-f27185d5b682",
+    accent: "#a855f7",
+    accentSoft: "rgba(168, 85, 247, 0.07)",
+  },
+  {
+    num: "ACHIEVEMENT_02",
+    title: "Spec-Driven Development com OpenSpec e Claude Code",
+    institution: "Udemy",
+    duration: "4.5h",
+    date: "29/12/2026",
+    code: "UC-e1a3c008-aafb-495c-be5f-26eee2a69607",
+    url: "https://ude.my/UC-e1a3c008-aafb-495c-be5f-26eee2a69607",
+    accent: "#22d3ee",
+    accentSoft: "rgba(34, 211, 238, 0.07)",
+  },
+  {
+    num: "ACHIEVEMENT_03",
     title: "Configuração e Deploy na Nuvem Microsoft Azure Cloud",
     institution: "DIO",
     duration: "2h",
     date: "03/08/2026",
     code: "LLPM4GDI",
     url: "https://www.dio.me/certificate/LLPM4GDI",
-    accent: "#0078d4", 
+    accent: "#0078d4",
     accentSoft: "rgba(0, 120, 212, 0.08)",
   },
   {
-    num: "ACHIEVEMENT_02",
+    num: "ACHIEVEMENT_04",
     title: "Sintaxe e Tipos de Dados em C#",
     institution: "DIO",
     duration: "3h",
     date: "12/05/2026",
     code: "NCWE9AFP",
     url: "https://www.dio.me/certificate/NCWE9AFP",
-    accent: "#00f0ff", 
+    accent: "#00f0ff",
     accentSoft: "rgba(0, 240, 255, 0.05)",
   },
   {
-    num: "ACHIEVEMENT_03",
+    num: "ACHIEVEMENT_05",
     title: "Introdução às IDEs e Ambiente .NET",
     institution: "DIO",
     duration: "2h",
     date: "06/05/2026",
     code: "XXV6TIF4",
     url: "https://www.dio.me/certificate/XXV6TIF4",
-    accent: "#3b82f6", 
+    accent: "#3b82f6",
     accentSoft: "rgba(59, 130, 246, 0.05)",
   },
   {
-    num: "ACHIEVEMENT_04",
+    num: "ACHIEVEMENT_06",
     title: "Git e GitHub: Primeiros Passos e Configuração",
     institution: "DIO",
     duration: "2h",
     date: "09/05/2026",
     code: "GDZKLZNB",
     url: "https://www.dio.me/certificate/GDZKLZNB",
-    accent: "#bb86fc", 
+    accent: "#bb86fc",
     accentSoft: "rgba(187, 134, 252, 0.05)",
   },
   {
-    num: "ACHIEVEMENT_05",
+    num: "ACHIEVEMENT_07",
     title: "Contribuindo em Projetos Open Source",
     institution: "DIO",
     duration: "1h",
     date: "12/05/2026",
     code: "MH0MYXV2",
     url: "https://www.dio.me/certificate/MH0MYXV2",
-    accent: "#4ade80", 
+    accent: "#4ade80",
     accentSoft: "rgba(74, 222, 128, 0.05)",
   },
   {
-    num: "ACHIEVEMENT_06",
+    num: "ACHIEVEMENT_08",
     title: "Carreira 4.0: Soft Skills, LinkedIn e IA",
     institution: "IFPE - Campus Paulista",
     duration: "3h",
     date: "22/04/2026",
     code: "20599070.02672842",
     url: "https://www.even3.com.br/documentos",
-    accent: "#eab308", 
+    accent: "#eab308",
     accentSoft: "rgba(234, 179, 8, 0.05)",
   },
 ];
 
-function CertCard({ cert, index }: { cert: typeof certifications[0]; index: number }) {
+function CertCard({
+  cert,
+  index,
+}: {
+  cert: (typeof certifications)[number];
+  index: number;
+}) {
   const [hovered, setHovered] = useState(false);
 
   return (
@@ -112,7 +140,14 @@ function CertCard({ cert, index }: { cert: typeof certifications[0]; index: numb
       />
 
       <div>
-        <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: "1.25rem" }}>
+        <div
+          style={{
+            display: "flex",
+            justifyContent: "space-between",
+            alignItems: "center",
+            marginBottom: "1.25rem",
+          }}
+        >
           <div style={{ display: "flex", alignItems: "center", gap: "0.4rem" }}>
             <ShieldCheck size={14} style={{ color: cert.accent }} />
             <span
@@ -164,6 +199,7 @@ function CertCard({ cert, index }: { cert: typeof certifications[0]; index: numb
             color: "var(--muted-custom)",
             marginBottom: "1.5rem",
             opacity: 0.8,
+            wordBreak: "break-all",
           }}
         >
           HASH: <span style={{ color: "var(--fg)" }}>{cert.code}</span>
@@ -171,17 +207,17 @@ function CertCard({ cert, index }: { cert: typeof certifications[0]; index: numb
       </div>
 
       <div style={{ marginTop: "auto", paddingTop: "1rem" }}>
-      <div
-        style={{
-          display: "flex",
-          justifyContent: "space-between", 
-          alignItems: "center",
-          fontSize: "0.75rem",
-          fontFamily: "var(--font-mono)",
-          borderTop: "1px dashed var(--border)",
-          paddingTop: "0.85rem",
-        }}
-      >
+        <div
+          style={{
+            display: "flex",
+            justifyContent: "space-between",
+            alignItems: "center",
+            fontSize: "0.75rem",
+            fontFamily: "var(--font-mono)",
+            borderTop: "1px dashed var(--border)",
+            paddingTop: "0.85rem",
+          }}
+        >
           <span style={{ color: "var(--muted-custom)", fontSize: "0.7rem" }}>
             ISSUED: {cert.date}
           </span>
@@ -227,15 +263,22 @@ function CertCard({ cert, index }: { cert: typeof certifications[0]; index: numb
 
 export function Certifications() {
   return (
-    <section id="certifications" style={{ padding: "6rem 1.5rem", borderBottom: "1px solid var(--border)" }}>
+    <section
+      id="certifications"
+      style={{ padding: "6rem 1.5rem", borderBottom: "1px solid var(--border)" }}
+    >
       <div style={{ maxWidth: "72rem", margin: "0 auto" }}>
-        
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5 }}
           viewport={{ once: true }}
-          style={{ display: "flex", alignItems: "center", gap: "1rem", marginBottom: "2rem" }}
+          style={{
+            display: "flex",
+            alignItems: "center",
+            gap: "1rem",
+            marginBottom: "2rem",
+          }}
         >
           <p
             style={{
@@ -284,7 +327,6 @@ export function Certifications() {
             <CertCard key={cert.num} cert={cert} index={i} />
           ))}
         </div>
-
       </div>
     </section>
   );
